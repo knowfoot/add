@@ -1,0 +1,3 @@
+import experiments.exp_rank_collapse
+import experiments.exp_fisher_divergence
+import experiments.exp_rank_stabilization
